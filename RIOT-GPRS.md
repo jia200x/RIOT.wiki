@@ -25,7 +25,7 @@ A board kit for SIM900 was bought for easy development. It comes bundled with th
 It’s required the implementation of a SIM900 driver. In a GSM network all data is carried using a PPP protocol, so the driver requires a PPP stack (named GNRC PPP) for internet access. The PPP stack is described in RFC 1661 (Point to Point protocol), RFC 1662 (PPP in HDLC-like framing) and RFC 1332 (Internet Protocol Control Protocol for IPv4).
 There's a PPP stack implementation in Contiki OS available at Contiki's github
 
-Unfortunately there are no mobile operators that work with IPv6. Nevertheless is possible to use some mechanism like 6in4 that makes possible to forward IPv6 packets over an IPv4 tunnel. Check IPv6 over IPv4 section for further details.
+Unfortunately there are no mobile operators that work with IPv6. Nevertheless is possible to use some mechanism like 6in4 that makes possible to forward IPv6 packets over an IPv4 tunnel. Check [[IPv6 over IPv4 tunneling]] section for further details.
 
 By the RIOT side, this involved the development of a pppdev interface (see Technical stuff)
 
