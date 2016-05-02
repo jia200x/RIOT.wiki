@@ -30,7 +30,7 @@ Unfortunately there are no mobile operators that work with IPv6. Nevertheless is
 By the RIOT side, this involved the development of a pppdev interface (see Technical stuff)
 
 ## Technical Stuff
-Check the [Technical stuff](www.google.cl) section for further information about the implementation.
+Check the [Technical stuff](Technical_stuff) section for further information about the implementation.
 
 ## Work status
 For the PPP stack:
