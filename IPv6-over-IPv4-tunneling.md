@@ -4,4 +4,4 @@ For ingoing data, the tunnel broker is responsable of encapsulating IPv6 into IP
 
 ![IPv6 over IPv4 tunneling](http://s32.postimg.org/ve30x2qdx/Tunneling_2.jpg)
 
-There's an implementation of 6in4 in Akaros' Plan9 (UC Berkeley), available at Plan9's github . The chosen tunnel broker is Hurricane Electric Internet Service
+There's an implementation of 6in4 in Akaros' Plan9 (UC Berkeley), available at [Plan9's github](https://github.com/brho/plan9/blob/master/sys/src/cmd/ip/6in4.c) . The chosen tunnel broker is [Hurricane Electric Internet Service](https://www.tunnelbroker.net)
