@@ -17,17 +17,18 @@ The goal is to implement this GPRS internet access in RIOT, and configure it in 
 
 ## Hardware used
 
-Atmel SAMR21 Xplained Pro. (Datasheet)
-SIMCOM SIM900 GSM modem (Datasheet, AT commands)
-A board kit for SIM900 was bought for easy development. It comes bundled with the modem.
+* Atmel SAMR21 Xplained Pro. ([Datasheet](http://www.atmel.com/Images/Atmel-42243-SAMR21-Xplained-Pro_User-Guide.pdf))
+* SIMCOM SIM900 GSM modem ([Datasheet](http://www.amuroboclub.in/downloads/ebooks/GSM_MANUAL_SIM900_Hardware%20Design_V2.00.pdf), [AT commands](http://www.propox.com/download/docs/SIM900_AT.pdf))
+
+A [board kit for SIM900](http://www.amazon.de/SainSmart-SIM900-Function-Adapter-Raspberry/dp/B00INJZSL6/ref=sr_1_1?ie=UTF8&qid=1455026064&sr=8-1&keywords=sainsmart+gprs) was bought for easy development. It comes bundled with the modem.
 
 ## Implementation
-It’s required the implementation of a SIM900 driver. In a GSM network all data is carried using a PPP protocol, so the driver requires a PPP stack (named GNRC PPP) for internet access. The PPP stack is described in RFC 1661 (Point to Point protocol), RFC 1662 (PPP in HDLC-like framing) and RFC 1332 (Internet Protocol Control Protocol for IPv4).
-There's a PPP stack implementation in Contiki OS available at Contiki's github
+It’s required the implementation of a **SIM900 driver**. In a GSM network all data is carried using a PPP protocol, so the driver requires a **PPP stack** (named GNRC PPP) for internet access. The PPP stack is described in [RFC 1661](https://tools.ietf.org/html/rfc1661) (Point to Point protocol), [RFC 1662](https://tools.ietf.org/html/rfc1662) (PPP in HDLC-like framing) and [RFC 1332](https://tools.ietf.org/html/rfc1332) (Internet Protocol Control Protocol for IPv4).
+There's a PPP stack implementation in Contiki OS available at [Contiki's github](https://github.com/adamdunkels/contiki-1.x/tree/master/contiki/ppp).
 
 Unfortunately there are no mobile operators that work with IPv6. Nevertheless is possible to use some mechanism like 6in4 that makes possible to forward IPv6 packets over an IPv4 tunnel. Check [[IPv6 over IPv4 tunneling]] section for further details.
 
-By the RIOT side, this involved the development of a pppdev interface (see Technical stuff)
+By the RIOT side, this involved the development of a **pppdev** interface (see Technical stuff)
 
 ## Technical Stuff
 Check the [Technical stuff](Technical stuff) section for further information about the implementation.
