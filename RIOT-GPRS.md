@@ -11,7 +11,7 @@ For the case, the border router is a RIOT node.
 
 The next picture shows the operation of this kind of RIOT based IoT:
 
-FOTO
+![End to end schema](http://s32.postimg.org/g961kcgt1/schema3_3.jpg)
 
 The goal is to implement this GPRS internet access in RIOT, and configure it in a way that permits end to end IPv6 communication for each node.
 
