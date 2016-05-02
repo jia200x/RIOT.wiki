@@ -2,7 +2,7 @@ Driver logic and the PPP stack are running in the same thread for efficiency rea
 
 The following pictures shows how this objects interact with SIM900 and RIOT:
 
-FOTO
+![GNRC PPP Schema](http://s32.postimg.org/m68184pp1/gnrc_ppp_schema.png)
 
 ## SIM900 driver
 
