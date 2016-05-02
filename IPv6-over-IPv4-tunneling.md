@@ -2,6 +2,6 @@ For outgoing data, IPv6 packets are encapsulated into IPv4 packets in border rou
 
 For ingoing data, the tunnel broker is responsable of encapsulating IPv6 into IPv4, and the border router is in charge of decapsulating packets.
 
-FOTO
+![IPv6 over IPv4 tunneling](http://s32.postimg.org/ve30x2qdx/Tunneling_2.jpg)
 
 There's an implementation of 6in4 in Akaros' Plan9 (UC Berkeley), available at Plan9's github . The chosen tunnel broker is Hurricane Electric Internet Service
