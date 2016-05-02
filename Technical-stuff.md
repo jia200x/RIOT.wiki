@@ -18,7 +18,7 @@ In case of a disconnection due to a network problem or shutdown of device, the L
 The pppdev interface is almost the same as the netdev2 interface, but the isr function is replaced with a driver_event function that receives as parameters the ppdev object and an event. This way is easy to send information from and to the PPP stack. The rest of the functions are the same (recv, send, etc)
 
 ## GNRC PPP
-The GNRC PPP stack is composed of a Link Control Protocol and one or more Network Control Protocols. There are other protocols that are not being implemented (e.g CHAP and PAP authentication), but there are structures for implement them.
+The GNRC PPP stack is composed of a Link Control Protocol, an Authentication protocol (optional) and one or more Network Control Protocols.
 
 All control protocols (LCP and NCP) work with a Finite State Machine (see [Option Negotiation Automaton](https://tools.ietf.org/html/rfc1661#page-11)) that handles in a very good way the negotiation. These protocols are stacked, and each protocol starts working only when it's lower protocol is in Opened state (a.k.a up).
 
